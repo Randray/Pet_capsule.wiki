@@ -165,7 +165,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Ominaisuus 2
 
-![](https://www.lucidchart.com/publicSegments/view/2fdc5319-3a00-4214-828a-c57ac1d07e84/image.jpeg)
+![](https://www.lucidchart.com/publicSegments/view/f22d3e83-4a92-4714-8bf8-b090d4b7e49d/image.jpeg)
 
 ### Ominaisuus 3
 
