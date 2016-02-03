@@ -165,10 +165,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Ominaisuus 2
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+![](https://www.lucidchart.com/publicSegments/view/2fdc5319-3a00-4214-828a-c57ac1d07e84/image.jpeg)
 
 ### Ominaisuus 3
 
