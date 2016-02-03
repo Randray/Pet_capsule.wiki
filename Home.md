@@ -5,7 +5,7 @@ Tämä dokumentti on "elävä"-dokumentti, joka päivittyy jatkuvasti. Se on kar
 tv:NarsuMan
 
 
-
+![](https://www.lucidchart.com/publicSegments/view/ba5c9afe-9a82-42b6-a901-73b8343d93a2/image.jpeg)
 ## Pet capsule-palvelun vaatimusmäärittely
 
 Dokumentin versionumero 0.1
