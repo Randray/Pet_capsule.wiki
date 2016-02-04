@@ -34,12 +34,12 @@ Sisällysluettelo ?
 
 ### Tilaaja
 
-  * Pet capsule OY
+  * Pet capsule Oy Narsuman
 
 ### Toimittaja
   * B4-ryhmä
-  * Jyri Heinilä
-  * Joona Karusalmi
+  * Jyri Heinilä(Randray)
+  * Joona Karusalmi(JKaru)
   * Henri Pollari 
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
