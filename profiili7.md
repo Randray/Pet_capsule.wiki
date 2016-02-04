@@ -12,3 +12,6 @@
 ## Ryhmä/segmentti
 
 * Riskitekijä >:3
+
+## Välinet
+* Aivan liikkaa tietokoneita, servereitä, reitittimiä,jne. 
