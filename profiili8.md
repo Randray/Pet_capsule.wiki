@@ -4,7 +4,7 @@
 * Lassi Lapsekas
 * Iloinen, energiaa täynnä oleva ala-asteikäinen lapsi
 * Leikkii usein Töpsö-koiransa kanssa
-* Perheen lähtiessä reissuun koira pitää yleensä viedä jonkun luokse hoidettavaksi, joka on tuskallista Lassille
+* Perheen lähtiessä reissuun koira pitää yleensä viedä jonkun luokse hoidettavaksi, mikä on tuskallista Lassille
 * Lassi haluaisi nähdä koiraansa reissuissakin
 
 
