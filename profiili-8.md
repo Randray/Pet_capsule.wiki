@@ -1,0 +1,1 @@
+![](http://memesvault.com/wp-content/uploads/Angry-Meme-Face-Transparent-06.png)
