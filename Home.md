@@ -69,7 +69,7 @@ Sisällysluettelo ?
 
 ## Sidosryhmäkartta (Stakeholder map)
 
-![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
+![](https://www.lucidchart.com/publicSegments/view/2953ca3a-fa9e-4cf4-a021-f2f0bf6d331c/image.jpeg)
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
