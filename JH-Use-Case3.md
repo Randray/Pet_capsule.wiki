@@ -1,27 +1,18 @@
 
 
 
-Käyttötapauskuvaus-pohja
-
-# Lähde
-
-Tämä wiki-dokumentin runko pohjautuu seuraavaan lähteeseen. 
-
-http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173
-
-Kiitokset alkuperäisen tekijöille!
+Käyttötapauskuvaus
 
 
-## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+
+## Videopuhelun lopettaminen
+
+Videopuhelun lopettaminen
 
 ## Kuva
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
-
-Alkuperäinen lähde: wikipedia.org
+![](https://www.lucidchart.com/publicSegments/view/143330f1-85cd-479a-b024-e2534d648817/image.png)
 
 ###Laatija	Kirjataan laatijan nimi.
 
