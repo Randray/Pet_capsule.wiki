@@ -64,6 +64,14 @@ Sisällysluettelo ?
 
 ## Asiakasprofiilit (Customer Profiles)
 
+* [Profiili 1](https://github.com/Randray/Pet_capsule/wiki/profiili1)
+* [Profiili 2](https://github.com/Randray/Pet_capsule/wiki/profiili2)
+* [Profiili 3](https://github.com/Randray/Pet_capsule/wiki/profiili3)
+* [Profiili 4](https://github.com/Randray/Pet_capsule/wiki/profiili4)
+* [Profiili 5](https://github.com/Randray/Pet_capsule/wiki/profiili5)
+* [Profiili 6](https://github.com/Randray/Pet_capsule/wiki/profiili6)
+* [Profiili 7](https://github.com/Randray/Pet_capsule/wiki/profiili7)
+* [Profiili 8](https://github.com/Randray/Pet_capsule/wiki/profiili8)
 
 
 
