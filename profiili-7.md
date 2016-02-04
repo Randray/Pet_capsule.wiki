@@ -4,3 +4,5 @@
 
 * Joni Julmuri
 * Joni on 46 vuotias hakkeri.
+
+* Joni on hakkeroinut koko elämänsä kaikkien 
