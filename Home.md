@@ -39,7 +39,7 @@ Sisällysluettelo ?
 
 ### Tilaaja
 
-  *Pet capsule OY
+  * Pet capsule OY
 
 ### Toimittaja
   * B4-ryhmä
