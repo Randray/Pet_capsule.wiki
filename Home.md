@@ -1,4 +1,3 @@
-http://imgur.com/gallery/YUEOP :3
 ## Pet capsule-palvelun vaatimusmäärittely
 
 Dokumentin versionumero 0.1
