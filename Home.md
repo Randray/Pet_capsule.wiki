@@ -42,7 +42,7 @@ Sisällysluettelo ?
   *Pet capsule OY
 
 ### Toimittaja
-
+  *B4-ryhmä
   * Jyri Heinilä
   * Joona Karusalmi
   * Henri Pollari 
