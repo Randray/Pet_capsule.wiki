@@ -39,12 +39,13 @@ Sisällysluettelo ?
 
 ### Tilaaja
 
-  * Kuka on tilaaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+  *Pet capsule OY
 
 ### Toimittaja
 
-  * Kuka on toimittaja, yhteistiedot ?
+  * Jyri Heinilä
+  * Joona Karusalmi
+  * Henri Pollari 
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
 ### Aikataulu
