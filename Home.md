@@ -127,19 +127,17 @@ Sisällysluettelo ?
 
 ### Käyttötapaus 1
 
-   * []()
+   * [Eläin on häkissä](https://github.com/Randray/Pet_capsule/wiki/JH-Use-Case1)
 
 ### Käyttötapaus 2
 
-   * []()
+   * [Videopuhelun aloitus](https://github.com/Randray/Pet_capsule/wiki/JH-Use-Case2)
 
 ### Käyttötapaus 3
 
-   * []()
+   * [Videopuhelun lopetus](https://github.com/Randray/Pet_capsule/wiki/JH-Use-Case3)
 
-### Käyttötapaus 4
 
-   * []()
 
 ## Riskit  (Risks)
 
