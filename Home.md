@@ -35,9 +35,9 @@ Sisällysluettelo ?
 
 ### Toimittaja
   * B4-ryhmä
-  * Jyri Heinilä(Randray)
-  * Joona Karusalmi(JKaru)
-  * Henri Pollari 
+  * Jyri Heinilä (Randray)
+  * Joona Karusalmi (JKaru)
+  * Henri Pollari (Theleiba)
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
 ### Aikataulu
