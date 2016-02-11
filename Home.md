@@ -108,11 +108,11 @@ Sisällysluettelo ?
 
 
 
-### Ominaisuus 1
+### Videopuhelu
 
-### Ominaisuus 2
+### Lämpötilansäätö
 
-### Ominaisuus 3
+### Herkunjakaja
 
 ### Ominaisuus 4
 
