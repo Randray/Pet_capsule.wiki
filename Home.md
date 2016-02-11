@@ -122,7 +122,6 @@ Sisällysluettelo ?
 
 ### Videopuhelun Use Case
 
-![JH](https://www.lucidchart.com/publicSegments/view/143330f1-85cd-479a-b024-e2534d648817/image.png)
 
 ### Käyttötapaus 1
 
