@@ -112,11 +112,19 @@ Sisällysluettelo ?
 
 ### Lämpötilansäätö
 
-### Herkunjakaja
+### Ruoanjakaja
 
 ### Etäruokinta
 
-### 
+### Käyttöliittymä
+
+### Eläimen läsnäolon tunnistaja (?)
+
+### Etäkäyttöliittymä
+
+### Käyttäjätunnus
+
+
 
  
 
