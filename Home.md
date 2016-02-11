@@ -108,11 +108,11 @@ Sisällysluettelo ?
 
 
 
-### Videopuhelu
+### [Videopuhelu](https://github.com/Randray/Pet_capsule/wiki/Videopuhelu)
 
-### Lämpötilansäätö
+### [Lämmönsäätö](https://github.com/Randray/Pet_capsule/wiki/L%C3%A4mp%C3%B6tilans%C3%A4%C3%A4t%C3%B6-%28Ominaisuus%29)
 
-### Ruoanjakaja
+### [Ruoanjakaja](https://github.com/Randray/Pet_capsule/wiki/Ruoanjakaja-%28Ominaisuus%29)
 
 ### Etäruokinta
 
