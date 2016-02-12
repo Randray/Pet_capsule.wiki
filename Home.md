@@ -50,8 +50,8 @@ Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule
 ### Sidosryhmät (Stakeholders)
 
 * Asiakkaat
-** Lapset
-** Matkustelevat aikuiset
+* * Lapset
+* * Matkustelevat aikuiset
 * Pet-Capsule Hotellin pyrittäjät
 * Kilpailijat
 * Hakkerit
