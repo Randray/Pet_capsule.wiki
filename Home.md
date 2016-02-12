@@ -18,16 +18,11 @@ Sisällysluettelo ?
 
 
 ## Johdatus
+Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule 
 
-  * Mikä on tämän dokumentin tehtävä? 
-  * Mihin se liittyy ? 
-  * Tärkeätä tietää
-  * Oleellista lukijalle ?
+### Lyhyt tuotekuvaus
 
-### Lyhyt tuote/palvelukuvaus/asiakastarina
-
-  * Mitä määritetyltä palvelulta odotetaan? lyhyesti
-  * Asiakastarina
+ Kehittelemme Pet-Capsule häkki ,jossa on mahdollista ottaa video yhteys häkkin ja ruokkia etänä eläintä. 
 
 ### Tilaaja
 
@@ -35,7 +30,7 @@ Sisällysluettelo ?
 
 ### Toimittaja
   * B4-ryhmä
-  * Jyri Heinilä [(RandRay)](https://github.com/Randray)
+  * Jyri Heinilä [(Randray)](https://github.com/Randray)
   * Joona Karusalmi [(JKaru)](https://github.com/JKaru)
   * Henri Pollari [(Theleiba)](https://github.com/Theleiba)
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
@@ -54,10 +49,14 @@ Sisällysluettelo ?
 
 ### Sidosryhmät (Stakeholders)
 
-
-
-
-
+* Asiakkaat
+** Lapset
+** Matkustelevat aikuiset
+* Pet-Capsule Hotellin pyrittäjät
+* Kilpailijat
+* Hakkerit
+* Sijoittajat
+ 
 
 
 
@@ -100,6 +99,10 @@ Sisällysluettelo ?
 
 ![](https://www.lucidchart.com/publicSegments/view/70c526a7-b5bf-4623-9444-16e649aee39a/image.jpeg)
 
+### Käyttötapaus 
+
+   * [Videopuhelu](https://github.com/Randray/Pet_capsule/wiki/JH-Use-Case1)
+
 ### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
 
 
@@ -130,12 +133,10 @@ Sisällysluettelo ?
 
 ## Käyttötapaukset
 
-### Videopuhelun Use Case
 
 
-### Käyttötapaus 1
 
-   * [Eläin on häkissä](https://github.com/Randray/Pet_capsule/wiki/JH-Use-Case1)
+
 
 ### Käyttötapaus 2
 
