@@ -23,7 +23,12 @@ Pet capsule OY
 8. Aikataulu
 9. Sidosryhmät
 10. Asiakasprofiilit
-11. 
+11. Sidosryhmäkartta
+12. Yleinen palvelun asiakaspolku
+13. Asiakaspolku Videopuhelu 
+14. Käyttötapaus 
+15. Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
+16. 
 
 
 ## Johdatus
