@@ -28,7 +28,13 @@ Pet capsule OY
 13. Asiakaspolku Videopuhelu 
 14. Käyttötapaus 
 15. Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
-16. 
+16. Tärkeimmät piirteet/ominaisuudet (Features)
+17. Riskit (Risks)
+18. Yleiset vaatimukset (Functional Requirements)
+19. Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
+20. Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
+21. Riskiperustainen esi-testaussuunnitelma
+22. Lähteet
 
 
 ## Johdatus
@@ -121,7 +127,7 @@ Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule
 
 
 
-## Tärkeimmät piirteet/ominaisuudet (Features)
+## Tärkeimmät piirteet/ominaisuudet 
 
 
 
@@ -162,7 +168,7 @@ Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule
 
 
 
-## Riskit  (Risks)
+## Riskit  
 
    * [Riskienhallinta](https://fi.wikipedia.org/wiki/Riskienhallinta)
 
@@ -184,7 +190,7 @@ Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule
 |YVA0002| Palvelun täytyy toimia Windows Phonessa | totetutus |  "ASAP"-tuotantotiimi | P2 |
 |YVA0003| Palvelun täytyy toimia Windows 95:ssa, koska johtajalla on moinen koneessaan! | totetuts |  "ASAP"-tuotantotiimi | P5 |
 
-## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
+## Tunnistetut toiminnnalliset vaatimukset (
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -195,7 +201,7 @@ Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
 
-## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
+## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset 
 
   * [Esimerkkejä tietoturvavaatimuksista](https://confluence.csc.fi/display/oppija/10.+Tietoturvavaatimukset)
 
@@ -233,7 +239,7 @@ Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule
 
 
 
-### Luokkaehdokkaat (Class proposal)
+### Luokkaehdokkaat 
 
   * Yleensä osa tarkempaa suunnittelua
   * Voidaan viitata linkeillä...
@@ -242,19 +248,19 @@ Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule
 
 ![](https://www.lucidchart.com/publicSegments/view/16b2b5a7-f349-48bf-8efb-594521131e09/image.png)
 
-### Luokkamalli (Class Diagram)
+### Luokkamalli 
 
   * Ainoastaan karkea kuvaus tarpeen ?
 
 ![](https://www.lucidchart.com/publicSegments/view/c680dd6c-6e68-43b7-bf6c-421bbe21a17c/image.png)
 
-### Toiminta kuvaus (Sequence Diagram)
+### Toiminta kuvaus 
 
   * Sekvenssikuvalla on aika kätevä esittää muutakin
 
 ![](https://en.wikipedia.org/wiki/File:CheckEmail.svg)
 
-### Sijoittelunäkymä (Deployment diagram
+### Sijoittelunäkymä 
 
   * Vaatimusmäärittelyssä tämä saattaa olla yksi hyödyllisimpiä UML-kuvauksia ?
   * Miten ohjelmisto/palvelu tulee karkeasti toimimaan osana vanhaa totetutusta..
@@ -294,9 +300,6 @@ Toiminnallisuudet ja toteuttamisjärjestys
 
 ## Standardit ja lähteet
 
-
-
-# Lähteet
 
 # Lähteitä
 
