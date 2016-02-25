@@ -1,1 +1,1 @@
-eq
+![](https://www.lucidchart.com/publicSegments/view/bc4fd6d4-886f-4ec5-9939-9b001931ad26/image.jpeg)
