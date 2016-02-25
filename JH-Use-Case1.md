@@ -1,10 +1,8 @@
 
-# Käyttötapauskuvaus
-
-## Videopuhelu
+# Nightvision call
 
 
-![](https://www.lucidchart.com/publicSegments/view/70c526a7-b5bf-4623-9444-16e649aee39a/image.jpeg)
+![](https://www.lucidchart.com/publicSegments/view/5710f858-bd57-49b1-8b2b-ec0a959fcef7/image.png)
 
 ###Laatija Jyri Heinilä
 
