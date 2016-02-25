@@ -28,11 +28,11 @@ Pet capsule OY
 13. Asiakaspolku Videopuhelu 
 14. Käyttötapaus 
 15. Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
-16. Tärkeimmät piirteet/ominaisuudet (Features)
-17. Riskit (Risks)
-18. Yleiset vaatimukset (Functional Requirements)
-19. Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
-20. Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
+16. Tärkeimmät ominaisuudet 
+17. Riskit 
+18. Yleiset vaatimukset 
+19. Tunnistetut toiminnnalliset vaatimukset 
+20. Tunnistetut laadulliset /ei-toiminnalliset vaatimukset 
 21. Riskiperustainen esi-testaussuunnitelma
 22. Lähteet
 
