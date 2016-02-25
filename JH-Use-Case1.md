@@ -3,7 +3,7 @@
  
 ## Kuva
 
-![](https://www.lucidchart.com/publicSegments/view/5710f858-bd57-49b1-8b2b-ec0a959fcef7/image.png)
+![](https://www.lucidchart.com/publicSegments/view/ac017003-e9a5-412b-9867-5bc265a7a41c/image.png)
 
 ###Laatija Jyri Heinilä
 
