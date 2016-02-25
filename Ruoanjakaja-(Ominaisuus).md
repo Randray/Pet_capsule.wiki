@@ -13,14 +13,10 @@ PetCapsule-lemmikkihäkin ruoanjakajaominaisuus. Kyseisen ominaisuuden avulla le
 Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
 * [Etäruokinta Use Case](https://github.com/Randray/Pet_capsule/wiki/JK-Use-Case-2-Et%C3%A4ruokinta)
-* [Use Case 2]
-
 
 ### Alustavat käyttäjätarinat (User Stories)
 
-* _Käyttäjänä haluan, että voin ruokkia lemmikkiäni milloin haluan ollessani poissa kotoa._
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* _Käyttäjänä haluan, että voin ruokkia lemmikkiäni milloin vaan ollessani poissa kotoa, sillä lemmikkini kuolisi ilman ruokaa._
 
 ### Käyttöliittymänäkymä/mock
 
