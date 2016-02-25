@@ -27,21 +27,22 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * Käyttäjä voi painaa nappia ruokkiakseen lemmikkiään milloin haluaa
 * Käyttäjä voi asettaa ajastetun ruokinta-aikataulun
+* Ruokinta-ajastimen täytyy toimia asetetun aikataulun mukaan
 * Halutessaan käyttäjä saa ilmoituksen, jos ruokakuppi pääsee tyhjenemään
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Ruokinta-ajastimen täytyy toimia asetetun aikataulun mukaan
+* 
 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* 
 
 
 ### Testauksessa huomioitavaa:
 
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
+* 
 * 
 
 
