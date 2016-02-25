@@ -64,10 +64,10 @@ Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule
 | Esi-katselmointi | 25.2.2017 | |  | P1 |
 | Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
 
-## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
+## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat 
 
 
-### Sidosryhmät (Stakeholders)
+### Sidosryhmät 
 
 * Asiakkaat
 * * Lapset
@@ -80,7 +80,7 @@ Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule
 
 
 
-## Asiakasprofiilit (Customer Profiles)
+## Asiakasprofiilit 
 
 * [Profiili 1](https://github.com/Randray/Pet_capsule/wiki/profiili1)
 * [Profiili 2](https://github.com/Randray/Pet_capsule/wiki/profiili2)
@@ -93,21 +93,21 @@ Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule
 
 
 
-## Sidosryhmäkartta (Stakeholder map)
+## Sidosryhmäkartta 
 
 ![](https://www.lucidchart.com/publicSegments/view/2953ca3a-fa9e-4cf4-a021-f2f0bf6d331c/image.jpeg)
 
-## Yleinen palvelun asiakaspolku (General Customer Journey)
+## Yleinen palvelun asiakaspolku 
 
 ![](https://camo.githubusercontent.com/1429ec848bc406a1bc7f38874188e4af03d3ee46/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31)
 
 
 
-## Palvelun osa-aluejako (Service Domain areas)
+## Palvelun osa-aluejako (
 
 
 
-## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
+## Tärkeimmät asiakaspolut  valituiden asiakasprofiilien näkökulmasta
 
  
 
