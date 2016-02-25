@@ -1,11 +1,11 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus Ruoanjakaja
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuuden vastuuhenkilö: Joona Karusalmi
+* Status: Ehdotus
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+PetCapsule-lemmikkihäkin ruoanjakajaominaisuus. Kyseisen ominaisuuden avulla lemmikkiä voidaan ruokkia, vaikka omistaja olisikin poissa kotoa. Ominaisuus voidaan asettaa ruokkimaan lemmikkiä tietyin väliajoin tai PetCapsule-applikaation kautta käskemällä esimerkiksi videopuhelun yhteydessä. 
 
 
 ### Käyttötapaukset (Use Cases)
