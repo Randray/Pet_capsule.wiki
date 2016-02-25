@@ -12,7 +12,7 @@ Videopuhelun aloitaminen
 
 ## Kuva
 
-![](https://www.lucidchart.com/publicSegments/view/143330f1-85cd-479a-b024-e2534d648817/image.png)
+![](https://www.lucidchart.com/publicSegments/view/5710f858-bd57-49b1-8b2b-ec0a959fcef7/image.png)
 
 
 
