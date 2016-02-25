@@ -1,14 +1,10 @@
 
 
 
-# Käyttötapauskuvaus
+
+# Senrsorin lopettama videopuhelu
 
 
-
-
-## Videopuhelun lopettaminen
-
-Videopuhelun lopettaminen
 
 ## Kuva
 
