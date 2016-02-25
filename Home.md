@@ -117,7 +117,7 @@ Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule
 
 ### Asiakaspolku Videopuhelu 
 
-![](https://www.lucidchart.com/publicSegments/view/70c526a7-b5bf-4623-9444-16e649aee39a/image.jpeg)
+![](https://www.lucidchart.com/publicSegments/view/98741268-b4b3-47d1-a478-b126309d1498/image.jpeg)
 
 ### Käyttötapaus 
 
