@@ -5,7 +5,7 @@
 
 ### Kuvaus
 
-PetCapsule-lemmikkihäkin ruoanjakajaominaisuus. Kyseisen ominaisuuden avulla lemmikkiä voidaan ruokkia, vaikka omistaja olisikin poissa kotoa. Ominaisuus voidaan asettaa ruokkimaan lemmikkiä tietyin väliajoin tai PetCapsule-applikaation kautta käskemällä esimerkiksi videopuhelun yhteydessä. 
+PetCapsule-lemmikkihäkin ruoanjakajaominaisuus. Kyseisen ominaisuuden avulla lemmikkiä voidaan ruokkia, vaikka omistaja olisikin poissa kotoa. Ominaisuus voidaan asettaa ruokkimaan lemmikkiä tietyin väliajoin tai PetCapsule-applikaation kautta käskemällä, esimerkiksi videopuhelun yhteydessä. 
 
 
 ### Käyttötapaukset (Use Cases)
@@ -29,13 +29,14 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjä voi painaa nappia ruokkiakseen lemmikkiään milloin haluaa
+* Käyttäjä voi asettaa ajastetun ruokinta-aikataulun
+* Halutessaan käyttäjä saa ilmoituksen, jos ruokakuppi pääsee tyhjenemään
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Ruokinta-ajastimen täytyy toimia asetetun aikataulun mukaan
+
 
 ### Ominaisuuteen liittyvät rajaukset
 
