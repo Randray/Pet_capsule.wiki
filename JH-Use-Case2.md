@@ -6,9 +6,8 @@
 
 
 
-## Videopuhelun aloittaminen
+## Sensorin aloittama videopuhelu
 
-Videopuhelun aloitaminen
 
 ## Kuva
 
