@@ -11,7 +11,7 @@
 
 ## Kuva
 
-![](https://www.lucidchart.com/publicSegments/view/5710f858-bd57-49b1-8b2b-ec0a959fcef7/image.png)
+![](https://www.lucidchart.com/publicSegments/view/b69dc378-22ac-48d6-863e-897536e056e1/image.jpeg)
 
 
 
