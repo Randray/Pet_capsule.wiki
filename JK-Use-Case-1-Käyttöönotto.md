@@ -9,7 +9,9 @@
 	
 ### Käyttäjäroolit
 
-  * Käyttäjä	Luku- ja kirjoitusoikeudet
+  * Käyttäjä	   Luku- ja kirjoitusoikeudet
+  * Huoltomies     Kaikki oikeudet
+  * System admin   Kaikki oikeudet
 
 ### Esitiedot/ehdot
 
