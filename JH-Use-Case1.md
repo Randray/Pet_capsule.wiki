@@ -20,6 +20,7 @@
 - Asiakas on asentanut puhelimeesi Pet-Capsule-sovelluksen.
 - Asiakaan puhelin on verkossa.
 - Pet-capsulessa pitää olla asennettuna Nightvision kamera
+- Obu = Observation unit
 
  
 
