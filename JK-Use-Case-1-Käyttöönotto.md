@@ -9,7 +9,7 @@
 	
 ### Käyttäjäroolit
 
-  * Käyttäjä	   Luku- ja kirjoitusoikeudet
+  * Käyttäjä       Luku- ja kirjoitusoikeudet
   * Huoltomies     Kaikki oikeudet
   * System admin   Kaikki oikeudet
 
@@ -41,7 +41,7 @@ Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
 v2	
 v3	
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Käyttötiheys
 
 Todennäköisesti vain kerran per käyttäjä, ellei useampaa PetCapsulea oteta käyttöön samassa taloudessa.
 
