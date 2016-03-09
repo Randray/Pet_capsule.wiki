@@ -36,25 +36,23 @@
 
 
 ### Käyttötapauksen kuvaus
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
+1. Eläin laukaisee capsulen sensorin.
+2. Obu lähetttää viestin severille että eläin on capsulessa.
+3. Severi lähettää omistajan puhelimeen.
+4. Puhelin ilmoittaa että eläin on capsulessa ja kertoo että puhelu on valmis alotettavaksi 
+5. Omistaja painaa nappia joka aloittaa puhelun
+
 
 ### Poikkeukset
- 
+  * Eläin kävelee ulos häkistä
+
 
 	
 ### Lopputulos	
-
+Hyvä sellaisille asiakkaille jotka eivät halua katsoa vain tyhjää häkkiä
 
 
 ### Käyttötiheys	
 
-Esim. Muutoksia tehdään n.100/päivässä
+Asiakkaan halujen mukaan vaikka joka päivä
 
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
