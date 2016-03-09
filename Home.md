@@ -52,7 +52,7 @@ Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule
   * B4-ryhmä
   * Jyri Heinilä [(Randray)](https://github.com/Randray)
   * Joona Karusalmi [(JKaru)](https://github.com/JKaru)
-  * Henri Pollari [(Theleiba)](https://github.com/Theleiba)
+
   
 
 ### Aikataulu
