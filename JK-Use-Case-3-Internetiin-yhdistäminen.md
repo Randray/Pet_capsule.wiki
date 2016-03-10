@@ -1,3 +1,5 @@
+![](https://www.lucidchart.com/publicSegments/view/aa2adb1f-3f52-43fc-a2f3-f006dea0e14b/image.jpeg)
+
 #Internetiin yhdistäminen Use Case
 
 ###Laatija	Joona Karusalmi
