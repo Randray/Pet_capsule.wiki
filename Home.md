@@ -116,9 +116,10 @@ Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule
 
 ### Käyttötapaus 
 
-   * [Videopuhelu](https://github.com/Randray/Pet_capsule/wiki/JH-Use-Case1)
+* [Nightvison call](https://github.com/Randray/Pet_capsule/wiki/JH-Use-Case1)
+* [Sensorin aloittama puhelu](https://github.com/Randray/Pet_capsule/wiki/JH-Use-Case2)
+* [Sensorin lopettama puhelu](https://github.com/Randray/Pet_capsule/wiki/JH-Use-Case3)
 
-### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
 
 
 
