@@ -1,6 +1,6 @@
 ## Pet capsule-palvelun vaatimusmäärittely
 
-Dokumentin versionumero 0.1
+Dokumentin versionumero 0.2
 
 ### Materiaalin luokittelu
 
