@@ -28,7 +28,7 @@
 * 5. Käyttäjä aktivoi PetCapsulen ja yhdistää sen internetiin.
 * 6. Käyttäjä tekee PetCapsule -käyttäjätilin.
 * 7. Käyttäjä yhdistää PetCapsulen puhelimeensa PetCapsule-sovelluksen avulla.
-* 8. PetCapsule on valmis käytettäväksi. :+1: 
+* 8. PetCapsule on valmis käytettäväksi.
 
 ### Poikkeukset
  
