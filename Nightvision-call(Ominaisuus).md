@@ -1,1 +1,51 @@
-# Ominaisuus
+# Ominaisuus Nightvision call
+
+* Ominaisuuden vastuuhenkilö: Jyr Heinilä
+* Status Hyväksytty
+
+### Kuvaus
+Omistja on eri puollella maailmaa tai hänen lemmikinsä ovat eläimiä jotka ovat aktiivisia ja haluaa katsoa kuinka eläin voi. Nightvision call mahdollistaa tämän. Pet-capsuleen saa nightvison cameran joka siis kuvaa normaalisti tai nightvision moodissa.
+
+### Käyttötapaukset (Use Cases)
+
+
+* [Use Case 1](https://github.com/Randray/Pet_capsule/wiki/JH-Use-Case1)
+
+
+
+### Alustavat käyttäjätarinat (User Storys)
+* Excotic animals asiakas haluaa nähdä kuinka hänen eläimensä käyttävät öisin
+* Excotic animals asiakas haluaa nähdä myös eläimenssä jotka ovat actiivisia öisin
+* Pet_Hotellin omistaja on huolissaan yhden eläimen kunnosta ja haluaa nähdä eläimen yöllä
+* Asiakas joutuu töittensä takia matkaamaan toiselle puollelle maapalloa ja tarkistaa miten eläin jakselee.
+
+#3
+
+### Käyttöliittymänäkymä/mock
+
+
+
+### Ominaisuuteen liittyvät toiminnalliset vaatimukset
+
+* Käyttäjä kirjauttuu Pet-capsule sovellukseen 
+* Käyttäjä painaa Nightvision Call-nappia
+
+### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+
+* Kirjautuminen ei saa kestää 2s kauempaa
+* Videopuhelun muodostaminen ei saa kestää 10s kauempaa
+
+
+### Ominaisuuteen liittyvät rajaukset
+
+* Pet-capsule tulee sisältää kamera joka on varustettu nightvison toiminnolla
+* 
+
+
+### Testauksessa huomioitavaa:
+
+* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
+* 
+
+
+### Aikataulu/Roadmap
