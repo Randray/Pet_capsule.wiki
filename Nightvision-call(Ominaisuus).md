@@ -19,7 +19,6 @@ Omistja on eri puollella maailmaa tai hänen lemmikinsä ovat eläimiä jotka ov
 * Pet_Hotellin omistaja on huolissaan yhden eläimen kunnosta ja haluaa nähdä eläimen yöllä
 * Asiakas joutuu töittensä takia matkaamaan toiselle puollelle maapalloa ja tarkistaa miten eläin jakselee.
 
-#3
 
 ### Käyttöliittymänäkymä/mock
 
