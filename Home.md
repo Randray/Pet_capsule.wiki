@@ -149,20 +149,6 @@ Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule
 
  
 
-## Käyttötapaukset
-
-
-
-
-
-
-### Käyttötapaus 2
-
-   * [Videopuhelun aloitus](https://github.com/Randray/Pet_capsule/wiki/JH-Use-Case2)
-
-### Käyttötapaus 3
-
-   * [Videopuhelun lopetus](https://github.com/Randray/Pet_capsule/wiki/JH-Use-Case3)
 
 
 
