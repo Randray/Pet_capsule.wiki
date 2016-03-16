@@ -1,6 +1,6 @@
 # Ominaisuus Nightvision call
 
-* Ominaisuuden vastuuhenkilö: Jyr Heinilä
+* Ominaisuuden vastuuhenkilö: Jyri Heinilä
 * Status Hyväksytty
 
 ### Kuvaus
@@ -48,4 +48,3 @@ Omistja on eri puollella maailmaa tai hänen lemmikinsä ovat eläimiä jotka ov
 * 
 
 
-### Aikataulu/Roadmap
