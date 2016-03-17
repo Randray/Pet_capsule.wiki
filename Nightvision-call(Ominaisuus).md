@@ -23,7 +23,7 @@ Omistja on eri puollella maailmaa tai hänen lemmikinsä ovat eläimiä jotka ov
 ### Käyttöliittymänäkymä/mock
 ![](http://i.imgur.com/q2tp5XR.png?1)
 
-* [mockup likn](https://www.fluidui.com/editor/live/preview/p_DDrvFhCNZuTxi7LIgRqEZOJsGLHT4TLG.1457625146870)
+* [mockup link](https://www.fluidui.com/editor/live/preview/p_DDrvFhCNZuTxi7LIgRqEZOJsGLHT4TLG.1457625146870)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
