@@ -33,14 +33,16 @@ Omistja on eri puollella maailmaa tai hänen lemmikinsä ovat eläimiä jotka ov
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Kirjautuminen ei saa kestää 2s kauempaa
-* Videopuhelun muodostaminen ei saa kestää 10s kauempaa
+* Kirjautuminen ei saa kestää 2s kauempaa.
+* Videopuhelun muodostaminen ei saa kestää 10s kauempaa.
+* Ei tarvitse kirjautua uudestaa ellei salana ole vaihtunut tai muita ongelmia
+* Nightvison call ei saa syödä liikkaa puhelimen akkua
 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Pet-capsule tulee sisältää kamera joka on varustettu nightvison toiminnolla
-* 
+* Pet-capsule tulee sisältää kamera joka on varustettu nightvison toiminnolla.
+* Videopuhelun laatu riippuu kamerasta mikä on asennettu capsuleen.
 
 
 ### Testauksessa huomioitavaa:
