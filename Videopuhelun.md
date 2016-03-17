@@ -11,6 +11,7 @@ Puhelimen/webselaimen/desktop applicaatiolla otetaan yhteys capsuleen videon vä
 ### Käyttötapaukset 
 
 [Sensorin aloittama puhelu](https://github.com/Randray/Pet_capsule/wiki/JH-Use-Case2)
+[Sensorin lopettama puhelu](https://github.com/Randray/Pet_capsule/wiki/JH-Use-Case3)
 
 
 ### Alustavat käyttäjätarinat 
@@ -21,10 +22,13 @@ Puhelimen/webselaimen/desktop applicaatiolla otetaan yhteys capsuleen videon vä
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Videopuhelu näkyy ruudulla
+* Lopetus viesti
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Videopuhelun muodostaminen ei saa kestää 10s kauempaa.
+* Videopuhelun lopettaminen ei saa jättää mitää reittiä auki
+
 
 
 ### Ominaisuuteen liittyvät rajaukset
