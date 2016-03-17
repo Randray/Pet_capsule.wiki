@@ -10,8 +10,8 @@ Puhelimen/webselaimen/desktop applicaatiolla otetaan yhteys capsuleen videon vä
 
 ### Käyttötapaukset 
 
-[Sensorin aloittama puhelu](https://github.com/Randray/Pet_capsule/wiki/JH-Use-Case2)
-[Sensorin lopettama puhelu](https://github.com/Randray/Pet_capsule/wiki/JH-Use-Case3)
+* [Sensorin aloittama puhelu](https://github.com/Randray/Pet_capsule/wiki/JH-Use-Case2)
+* [Sensorin lopettama puhelu](https://github.com/Randray/Pet_capsule/wiki/JH-Use-Case3)
 
 
 ### Alustavat käyttäjätarinat 
