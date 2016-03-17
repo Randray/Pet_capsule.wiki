@@ -13,7 +13,7 @@ Käyttäjätunnukset tehdään webselaimella/tietokonesovelluksella/puhelinsovel
 
 ### Alustavat käyttäjätarinat
 
-
+* Asiakas on ostanut PetCapsulen ja haluaa käyttää sitä. Käyttääkseen PetCapsulea asiakas tarvitsee tunnukset, joilla kirjautua sisään palveluun.
 
 ### Käyttöliittymänäkymä/mock
 
