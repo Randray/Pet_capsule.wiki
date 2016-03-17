@@ -35,5 +35,3 @@ Käyttäjätunnukset tehdään webselaimella/tietokonesovelluksella/puhelinsovel
 ### Testauksessa huomioitavaa:
 
 
-
-### Aikataulu/Roadmap
