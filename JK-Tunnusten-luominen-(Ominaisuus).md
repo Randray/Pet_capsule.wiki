@@ -1,4 +1,4 @@
-# Tunnusten luominen ominaisuus
+# Tunnusten luominen (Ominaisuus)
 
 * Ominaisuuden vastuuhenkilö: Joona Karusalmi
 * Status: Ehdotus
@@ -26,18 +26,14 @@ https://www.fluidui.com/editor/live/preview/p_ONtX8t4fZTuPp9RSFPKy8czzFTn5T2o6.1
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
 
 
 ### Testauksessa huomioitavaa:
 
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
 
 
 ### Aikataulu/Roadmap
