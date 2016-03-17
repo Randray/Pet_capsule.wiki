@@ -18,12 +18,11 @@ Käyttäjätunnukset tehdään webselaimella/tietokonesovelluksella/puhelinsovel
 ### Käyttöliittymänäkymä/mock
 
 ![](http://i.imgur.com/v0Cc4dZ.png)
-
+https://www.fluidui.com/editor/live/preview/p_ONtX8t4fZTuPp9RSFPKy8czzFTn5T2o6.1458224299935
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
