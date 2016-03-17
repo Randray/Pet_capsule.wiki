@@ -49,7 +49,7 @@ Omistaja on eri puollella maailmaa tai hänen lemmikinsä ovat eläimiä jotka o
 
 ### Testauksessa huomioitavaa:
 
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
+* Pitää testata ideaali oloissa
+* Pitää testata huonossa oloissa
 
 
