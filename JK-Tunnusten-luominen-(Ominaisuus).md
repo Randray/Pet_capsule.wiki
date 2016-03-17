@@ -26,11 +26,11 @@ https://www.fluidui.com/editor/live/preview/p_ONtX8t4fZTuPp9RSFPKy8czzFTn5T2o6.1
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-
+* Käyttäjätilille pitää pystyä kirjautumaan nopeasti käyttäjätilin luomisprosessin jälkeen, ettei asiakkaan tarvitse odottaa pitkään.
 
 ### Ominaisuuteen liittyvät rajaukset
 
-
+* Asiakas tarvitsee internet-yhteyden
 
 ### Testauksessa huomioitavaa:
 
