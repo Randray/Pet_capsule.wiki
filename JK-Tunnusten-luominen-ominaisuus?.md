@@ -1,5 +1,3 @@
-http://i.imgur.com/v0Cc4dZ.png
-
 # Tunnusten luominen ominaisuus
 
 * Ominaisuuden vastuuhenkilö: Joona Karusalmi
@@ -13,15 +11,13 @@ Käyttäjätunnukset tehdään webselaimella/tietokonesovelluksella/puhelinsovel
 
 * [Tunnusten luominen Use Case](https://github.com/Randray/Pet_capsule/wiki/JK-Use-Case-2-Tunnusten-luominen)
 
-### Alustavat käyttäjätarinat (User Storys)
+### Alustavat käyttäjätarinat
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![](http://i.imgur.com/v0Cc4dZ.png)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
