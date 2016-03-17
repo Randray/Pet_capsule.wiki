@@ -18,7 +18,7 @@ Käyttäjätunnukset tehdään webselaimella/tietokonesovelluksella/puhelinsovel
 ### Käyttöliittymänäkymä/mock
 
 ![](http://i.imgur.com/v0Cc4dZ.png)
-[Koko mockup]https://www.fluidui.com/editor/live/preview/p_ONtX8t4fZTuPp9RSFPKy8czzFTn5T2o6.1458224299935
+*[Koko mockup]https://www.fluidui.com/editor/live/preview/p_ONtX8t4fZTuPp9RSFPKy8czzFTn5T2o6.1458224299935
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
