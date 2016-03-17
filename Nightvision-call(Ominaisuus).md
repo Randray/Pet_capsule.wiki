@@ -4,7 +4,7 @@
 * Status Hyväksytty
 
 ### Kuvaus
-Omistja on eri puollella maailmaa tai hänen lemmikinsä ovat eläimiä jotka ovat aktiivisia ja haluaa katsoa kuinka eläin voi. Nightvision call mahdollistaa tämän. Pet-capsuleen saa nightvison cameran joka siis kuvaa normaalisti tai nightvision moodissa.
+Omistaja on eri puollella maailmaa tai hänen lemmikinsä ovat eläimiä jotka ovat aktiivisia ja haluaa katsoa kuinka eläin voi. Nightvision call mahdollistaa tämän. Pet-capsuleen saa nightvison cameran joka siis kuvaa normaalisti tai nightvision moodissa.
 
 ### Käyttötapaukset (Use Cases)
 
@@ -43,6 +43,8 @@ Omistja on eri puollella maailmaa tai hänen lemmikinsä ovat eläimiä jotka ov
 
 * Pet-capsule tulee sisältää kamera joka on varustettu nightvison toiminnolla.
 * Videopuhelun laatu riippuu kamerasta mikä on asennettu capsuleen.
+* Huono puhelimen nettiyhteys voi aiheuttaa videopuhelun pätkimistä
+
 
 
 ### Testauksessa huomioitavaa:
