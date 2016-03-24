@@ -43,5 +43,5 @@ Videopuhelu onnistui
 
 ### Testin "tuomio"/tulos:
 
-PASS Jos videopuhelun aloittaminen ja lopettaminen sujuvat moitteettoomasti
-FAIL Jos videopuhelun aloittaminen tai lopettaminen ei suju moiteettomasti
+* PASS Jos videopuhelun aloittaminen ja lopettaminen sujuvat moitteettoomasti
+* FAIL Jos videopuhelun aloittaminen tai lopettaminen ei suju moiteettomasti
