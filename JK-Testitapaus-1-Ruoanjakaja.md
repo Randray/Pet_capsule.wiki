@@ -12,7 +12,7 @@
 
 ### Testin kuvaus
 
-esim: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
+Testataan PetCapsulen ruoanjakolaitetta.
 
 ### Testin tavoite
 
@@ -36,8 +36,9 @@ Testaa ruoanjakajan eri toiminnot: ajastettu ruokinta, välitön ruokinta, "Säi
 3. Kokeile eri ajoilla
 4. Paina "Ruoki"-nappia PetCapsule-sovelluksessa
 5. Valvo ruoanjakajan toimintaa
-6. Testaa "Säiliö tyhjä" -merkkivalon toiminta painamalla ruokintanappia, kun ruokasäiliö on tyhjä.
-7. Testaa merkkivalon toiminta ajastetulla ruokinnalla.
+6. Toista 5-10 kertaa
+7. Testaa "Säiliö tyhjä" -merkkivalon toiminta painamalla ruokintanappia, kun ruokasäiliö on tyhjä.
+8. Testaa merkkivalon toiminta ajastetulla ruokinnalla.
 
 ### Huomioitava testin aikana
 
