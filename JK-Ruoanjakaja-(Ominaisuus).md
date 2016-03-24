@@ -1,4 +1,4 @@
-# Ominaisuus Ruoanjakaja
+# Ruoanjakaja (Ominaisuus)
 
 * Ominaisuuden vastuuhenkilö: Joona Karusalmi
 * Status: Ehdotus
@@ -20,7 +20,8 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![](http://i.imgur.com/v0Cc4dZ.png)
+[Koko mockup](https://www.fluidui.com/editor/live/preview/p_ONtX8t4fZTuPp9RSFPKy8czzFTn5T2o6.1458224299935)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
