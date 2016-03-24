@@ -12,7 +12,7 @@ PetCapsule-lemmikkihäkin ruoanjakajaominaisuus. Kyseisen ominaisuuden avulla le
 
 Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Etäruokinta](https://github.com/Randray/Pet_capsule/wiki/Et%C3%A4ruokinta-Use-Case)
+* [Etäruokinta](https://github.com/Randray/Pet_capsule/wiki/JK-Use-Case-4-Et%C3%A4ruokinta)
 
 ### Alustavat käyttäjätarinat (User Stories)
 
