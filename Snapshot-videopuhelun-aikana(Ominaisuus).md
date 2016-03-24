@@ -10,7 +10,7 @@ Kuvan kaappaus videopuhelun aikana.
 
 
 
-### Alustavat käyttäjätarinat (User Storys)
+### Alustavat käyttäjätarinat 
 
 * Kalervo Pulsu Kalervo haluaa esitellä koiraansa sukulaisilleen kaukana hänestä niin hän tarvitsee kuvan koirastaan.
 * Matias Moilanen haluaa eläimistään kuvia blogiinsa
