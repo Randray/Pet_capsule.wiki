@@ -12,11 +12,11 @@
 
 ### Testin kuvaus
 
-Testataan, että tietokantaan voidaan yhdistää ja luoda tietoa.
+Testataan, että PetCapsule-tietokantaan voidaan yhdistää, tehdä tunnukset ja luoda tietoa.
 
 ### Testin tavoite
 
-Testin tavoitteena on testata, että PetCapsulella voidaan luoda yhteys tietokantaan ja luoda sinne tietoa.
+Tavoitteena on luoda asiakastunnukset ja luoda niiden kautta tietoa lemmikistä.
 
 ### Linkit
 
