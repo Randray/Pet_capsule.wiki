@@ -16,13 +16,13 @@ esim: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle 
 
 ### Testin tavoite
 
-
+Testin tavoitteena on testata ruoanjako-ominaisuuden toimivuus ja löytää mahdolliset virheet.
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+  * Vaatimus: [REQID10202]()
+  * Käyttötapaus: [Etäruokinta](https://github.com/Randray/Pet_capsule/wiki/JK-Use-Case-4-Et%C3%A4ruokinta)
+  * Ominaisuus: [Ruoanjakaja](https://github.com/Randray/Pet_capsule/wiki/JK-Ruoanjakaja-%28Ominaisuus%29)
 
 ### Alkutilanne (Pre-state): 
 
