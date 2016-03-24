@@ -31,8 +31,13 @@ PetCapsule asennettu, tunnukset luotu, kirjauduttu, yhteys PetCapsuleen luotu
 ### Testiaskeleet (Test Steps)
 
 Testaa ruoanjakajan eri toiminnot: ajastettu ruokinta, välitön ruokinta, "Säiliö tyhjä" -valon toiminta
-1.
-
+1. Aseta ruokinta-ajat.
+2. Valvo ruoanjakajan toimintaa
+3. Kokeile eri ajoilla
+4. Paina "Ruoki"-nappia PetCapsule-sovelluksessa
+5. Valvo ruoanjakajan toimintaa
+6. Testaa "Säiliö tyhjä" -merkkivalon toiminta painamalla ruokintanappia, kun ruokasäiliö on tyhjä.
+7. Testaa merkkivalon toiminta ajastetulla ruokinnalla.
 
 ### Huomioitava testin aikana
 
@@ -40,10 +45,11 @@ Testaa ruoanjakajan eri toiminnot: ajastettu ruokinta, välitön ruokinta, "Säi
 
 ### Testin lopputilanne (End-State)
 
-esim.
- - Jokainen kirjaantuminen onnistui
+- Ruoanjakaja toimi odotusten mukaisesti
+- Ruoanjakaja asetti ruoan tarjolle asetettujen ruokinta-aikojen mukaisesti
+- Merkkivalo toimi oikein
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
+PASS Ruoanjakaja toimi
+FAIL Ruoanjakaja ei toiminut
