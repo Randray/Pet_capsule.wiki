@@ -19,7 +19,7 @@ Testin tavoitteena on testata ruoanjako-ominaisuuden toimivuus ja löytää mahd
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]()
+  * Vaatimus: [YVA0006](https://github.com/Randray/Pet_capsule/wiki#yleiset-vaatimukset)
   * Käyttötapaus: [Etäruokinta](https://github.com/Randray/Pet_capsule/wiki/JK-Use-Case-4-Et%C3%A4ruokinta)
   * Ominaisuus: [Ruoanjakaja](https://github.com/Randray/Pet_capsule/wiki/JK-Ruoanjakaja-%28Ominaisuus%29)
 
