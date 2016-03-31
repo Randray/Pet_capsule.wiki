@@ -22,16 +22,15 @@ Käyttäjätunnukset tehdään webselaimella/tietokonesovelluksella/puhelinsovel
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-
-
-### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
-
-* Käyttäjätilille pitää pystyä kirjautumaan nopeasti käyttäjätilin luomisprosessin jälkeen, ettei asiakkaan tarvitse odottaa pitkään.
+* Tunnukset pitää pystyä luomaan
+* Tunnuksille pitää pystyä kirjautumaan
 
 ### Ominaisuuteen liittyvät rajaukset
 
 * Asiakas tarvitsee internet-yhteyden
+* Palvelun pitää olla toiminnassa
+* Ylläpito
+* Ruuhka
 
-### Testauksessa huomioitavaa:
-
-
+### Testitapaus
+[Testitapaus](https://github.com/Randray/Pet_capsule/wiki/JK-Testitapaus-2-Tunnusten-luominen)
