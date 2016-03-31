@@ -16,7 +16,7 @@ Testin tavoitteena on tarkastella toimiinko videopuhelu.
 
 ### Linkit
 
-
+  * Vaatimus [YVA0008](https://github.com/Randray/Pet_capsule/wiki#yleiset-vaatimukset)
   * Käyttötapaus: [Use case 2](https://github.com/Randray/Pet_capsule/wiki/JH-Use-Case2)
   * Käyttötapaus: [Use case 3](https://github.com/Randray/Pet_capsule/wiki/JH-Use-Case3)
   * Ominaisuus: [Videopuhelu](https://github.com/Randray/Pet_capsule/wiki/Videopuhelu-%28Ominaisuus%29)
