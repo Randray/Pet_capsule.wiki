@@ -139,8 +139,6 @@ Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule
 |YVA0004| Puhelin sovelluksen on toimittava Apple tuotteissa|
 |YVA0005| Videopuhelun laatuu ei saa olla huono |
 |YVA0006| Eläin pitää pystyä ruokkimaan etänä |
-|YVA0007|  |
-|YVA0008|  |
 
 
 ## Tunnistetut toiminnnalliset vaatimukset 
