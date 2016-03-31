@@ -19,7 +19,7 @@ Tavoitteena on luoda asiakastunnukset.
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]()
+  * Vaatimus: [VAT0001](https://github.com/Randray/Pet_capsule/wiki#tunnistetut-toiminnnalliset-vaatimukset)
   * Käyttötapaus: [Tunnusten luominen](https://github.com/Randray/Pet_capsule/wiki/JK-Use-Case-2-Tunnusten-luominen)
   * Ominaisuus: [Tietokantaan yhdistäminen](https://github.com/Randray/Pet_capsule/wiki/JK-Tietokantaan-yhdist%C3%A4minen-%28Ominaisuus%29)
 
