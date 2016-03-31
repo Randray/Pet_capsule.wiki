@@ -17,7 +17,7 @@ Testin tavoitteena on testata kuinka hyvin Nightvison call toimii erillaisissa v
 
 ### Linkit
 
-  * Vaatimus YVA0007
+  * Vaatimus [YVA0007](https://github.com/Randray/Pet_capsule/wiki#yleiset-vaatimukset)
   * Käyttötapaus: [Use case 1](https://github.com/Randray/Pet_capsule/wiki/JH-Use-Case1)
   * Ominaisuus: [Nightvision call ](https://github.com/Randray/Pet_capsule/wiki/Nightvision-call(Ominaisuus))
 
