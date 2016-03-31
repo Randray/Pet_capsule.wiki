@@ -14,13 +14,13 @@ Tarkistetaan, että PetCapsule-nettisivuille voi kirjautua kuormituksen ollessa 
 
 ### Testin tavoite
 
-Testataan, että palveluun voidaan kirjautua, kun kuormitus on alle 80%. Yli 80% tapauksessa käyttäjä ohjataan odottamaan hieman, että palvelu on vähemmän tukossa.
+Testataan, että palveluun voidaan kirjautua, kun kuormitus on alle 80%. Palveluun ei voi kirjautua, kun kuormitus on 80% tai enemmän.
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+  * Vaatimus: [REQID10202]()   
+  * Käyttötapaus: [Tunnusten luominen](https://github.com/Randray/Pet_capsule/wiki/JK-Use-Case-2-Tunnusten-luominen)
+  * Ominaisuus: [Tietokantaan yhdistäminen](https://github.com/Randray/Pet_capsule/wiki/JK-Tietokantaan-yhdist%C3%A4minen-%28Ominaisuus%29)
 
 ### Alkutilanne (Pre-state): 
 
@@ -28,25 +28,23 @@ esim: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnu
 
 ### Testiaskeleet (Test Steps)
 
-esim
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
- 1. Aseta palvelun kuormitus
- 2. Mittaa kirjaantumiseen kuluva aika
- 3. Kirjaudu ulos palvelusta
+| Testiaskel | Odotettu tulos |
+|:-----:|:-----:|
+| Kirjaudutaan palveluun kuormituksen ollessa alle 80% | Kirjautuminen onnistuu |
+| Kirjaudutaan palveluun kuormituksen ollessa 80% | Kirjautuminen epäonnistuu |
+| Kirjaudutaan palveluun kuormituksen ollessa yli 80% | Kirjautuminen epäonnistuu |
+
 
 ### Huomioitava testin aikana
 
-esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+ * *Huomioi:* Kirjautuessa asiakas ohjeistetaan odottamaan jonkin aikaa, kun kuormitus on 80% tai enemmän
 
 ### Testin lopputilanne (End-State)
 
-esim.
- - Jokainen kirjaantuminen onnistui
+ - Kirjautuminen onnistui kuormituksen ollessa alle 80%
+ - Kirjautuminen epäonnistui kuormituksen ollessa 80%
+ - Kirjautuminen epäonnistui kuormituksen ollessa yli 80%
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
+PASS Kirjautuminen onnistui kuormitustason ollessa alle 80%
