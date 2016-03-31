@@ -28,7 +28,8 @@ Testin tavoitteena on testata kuinka hyvin Nightvison call toimii erillaisissa v
 
 ### Testiaskeleet:
 
-Toista seuraavat testiaskeleet pimeässä, hämärässä, valoisalla ja huoneen valossa. (
+Toista seuraavat testiaskeleet pimeässä, hämärässä, valoisalla ja huoneen valossa. 
+
 | Testiaskel | Odotettu tulos |
 |:-----:|:-----:|
 | Painetaan Nightvision-call nappia | Nightvision call alkaa |
