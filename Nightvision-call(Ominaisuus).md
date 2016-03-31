@@ -6,18 +6,19 @@
 ### Kuvaus
 Omistaja on eri puollella maailmaa tai hänen lemmikinsä ovat eläimiä jotka ovat aktiivisia ja haluaa katsoa kuinka eläin voi. Nightvision call mahdollistaa tämän. Pet-capsuleen saa nightvison cameran joka siis kuvaa normaalisti tai nightvision moodissa.
 
-### Käyttötapaukset (Use Cases)
+### Käyttötapaukset 
 
 
 * [Use Case 1](https://github.com/Randray/Pet_capsule/wiki/JH-Use-Case1)
 
 
 
-### Alustavat käyttäjätarinat (User Storys)
+### Alustavat käyttäjätarinat 
 * Excotic animals asiakas haluaa nähdä kuinka hänen eläimensä käyttävät öisin
 * Excotic animals asiakas haluaa nähdä myös eläimenssä jotka ovat actiivisia öisin
 * Pet_Hotellin omistaja on huolissaan yhden eläimen kunnosta ja haluaa nähdä eläimen yöllä
 * Asiakas joutuu töittensä takia matkaamaan toiselle puollelle maapalloa ja tarkistaa miten eläin jakselee.
+* Happy child haluaa esitellä kaunista koiraansa yläkylässä olessaan.
 
 
 ### Käyttöliittymänäkymä/mock
