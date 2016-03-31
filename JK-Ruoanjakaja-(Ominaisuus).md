@@ -36,26 +36,14 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Ruokinta-ajastimen täytyy toimia asetetun aikataulun mukaan
 * Halutessaan käyttäjä saa ilmoituksen, jos ruokakuppi pääsee tyhjenemään
 
-### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
-
-* 
-
-
 ### Ominaisuuteen liittyvät rajaukset
 
-* 
+* Ruokasäiliötä täytyy täyttää
 
 
 ### Testauksessa huomioitavaa:
 
-* 
-* 
+* Eri ruokakoostumukset esim. kuivamuona, märkämuona
 
-
-### Aikataulu/Roadmap
-
-
-
-
-
-
+### Testitapaus 
+[Testitapaus](https://github.com/Randray/Pet_capsule/wiki/JK-Testitapaus-1-Ruoanjakaja)
