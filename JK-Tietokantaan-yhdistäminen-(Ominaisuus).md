@@ -13,7 +13,7 @@ PetCapsulen yhdistäminen PetCapsule-tietokantaan.
 
 ### Alustavat käyttäjätarinat (User Stories)
 
-* Jos asiakas vie lemmikkinsä PetCapsule hotelliin, hoitajien täytyy tietää lemmikin tiedot.
+* Jarno Purnu vie lemmikkinsä PetCapsule hotelliin ja hän haluaa, että hoitajat tietävät lemmikin tiedot.
 
 ### Käyttöliittymänäkymä/mock
 
@@ -23,15 +23,14 @@ PetCapsulen yhdistäminen PetCapsule-tietokantaan.
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-
-
-### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
-
-
+* Asiakkaan lemmikin tiedot pitää voida laittaa tietokantaan
+* Asiakkaan lemmikin tiedot pitää näkyä tietokannassa
 
 ### Ominaisuuteen liittyvät rajaukset
 
+* Internet-nopeus
+* Ruuhka
+* Ylläpito
 
-
-### Testauksessa huomioitavaa:
-
+### Testitapaus
+[Testitapaus](https://github.com/Randray/Pet_capsule/wiki/JK-Testitapaus-3-Nettisivujen-kuormitus)
