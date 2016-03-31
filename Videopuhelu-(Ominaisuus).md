@@ -42,3 +42,6 @@ Puhelimen/webselaimen/desktop applicaatiolla otetaan yhteys capsuleen videon vä
 ### Testauksessa huomioitavaa:
 * Pitää testata ideaali oloissa
 * Pitää testata huonossa oloissa 
+### Testitapaus
+[Testitapaus](https://github.com/Randray/Pet_capsule/wiki/Testitapaus-2-JH)
+
