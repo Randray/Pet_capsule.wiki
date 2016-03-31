@@ -16,7 +16,12 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Stories)
 
-* _Käyttäjänä haluan, että voin ruokkia lemmikkiäni milloin vaan ollessani poissa kotoa, sillä lemmikkini kuolisi ilman ruokaa._
+* Jarno Purnu haluaa, että hän voi ruokkia lemmikkejään milloin vain ollessaan poissa kotoa, sillä hänen lemmikkinsä kuolisivat ilman ruokaa.
+* Simo Selin haluaa pystyä ruokkimaan eläimiään kaukaa, etteivät hänen lemmikkinsä kärsi nälästä.
+* Maija Laatikka haluaa helpottaa hotellissa olevien eläinten hoitoa automatisoidulla ruoanjakojärjestelmällä PetCapsuleissa.
+* Lassi Lapsekas haluaa ilahduttaa Töpsön päivää antamalla sille ruokaa.
+* Kalervo Pulsu haluaa ruoanjakajalaitteen, jotta hän voisi lepuuttaa kolottavia luitaan useammin.
+
 
 ### Käyttöliittymänäkymä/mock
 
