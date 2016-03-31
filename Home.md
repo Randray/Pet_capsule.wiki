@@ -3,6 +3,24 @@ Dokumentin versionumero 0.3
 
 ## Sisältö
 
+1. Materiaalin luokittelu
+2. Oikeudet
+3. Johdatus
+4. Lyhyt tuotekuvaus
+5. Tilaaja
+6. Toimittaja
+7. Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat 
+8. Sidosryhmät 
+9. Asiakasprofiilit 
+10. Sidosryhmäkartta
+11. Tärkeimmät asiakaspolut  valituiden asiakasprofiilien näkökulmasta
+12. Asiakaspolku käytöönotto
+13. Asiakaspolku Videopuhelu 
+14. Käyttötapaus
+15. Tärkeimmät ominaisuudet 
+16. Yleiset vaatimukset 
+17. Tunnistetut toiminnnalliset vaatimukset 
+18. Tunnistetut laadulliset /ei-toiminnalliset vaatimukset 
 
 
 ### Materiaalin luokittelu
@@ -44,8 +62,6 @@ Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule
 ### Sidosryhmät 
 
 * Asiakkaat
-* * Lapset
-* * Matkustelevat aikuiset
 * Pet-Capsule Hotellin pyrittäjät
 * Kilpailijat
 * Hakkerit
@@ -97,7 +113,7 @@ Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule
 
 
 
-## Tärkeimmät piirteet/ominaisuudet 
+## Tärkeimmät ominaisuudet 
 
 
 
