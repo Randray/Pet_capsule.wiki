@@ -6,9 +6,8 @@
 
 ### Päivityshistoria
 
-* versio 1.1 - 22.03.2016 - Tarhytti - pohjaan tehty kosmeettisia muutoksia
-* versio 1.0 - 24.12.2015 - Tarhytti - testitapaus hyväksytty
-* versio 0.1 - 26.06.2015 - Narsuman - testitapaus luotu
+* versio 0.2 - 31.03.2016 - Joona Karusalmi - testitapauksen täydennöksiä
+* versio 0.1 - 24.03.2016 - Joona Karusalmi - testitapaus luotu
 
 ### Testin kuvaus
 
@@ -40,10 +39,6 @@ Testaa ruoanjakajan eri toiminnot: ajastettu ruokinta, välitön ruokinta, "Säi
 7. Testaa "Säiliö tyhjä" -merkkivalon toiminta painamalla ruokintanappia, kun ruokasäiliö on tyhjä.
 8. Testaa merkkivalon toiminta ajastetulla ruokinnalla.
 
-### Huomioitava testin aikana
-
- * *Huomioi:* 
-
 ### Testin lopputilanne (End-State)
 
 - Ruoanjakaja toimi odotusten mukaisesti
@@ -53,4 +48,3 @@ Testaa ruoanjakajan eri toiminnot: ajastettu ruokinta, välitön ruokinta, "Säi
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 PASS Ruoanjakaja toimi
-FAIL Ruoanjakaja ei toiminut
