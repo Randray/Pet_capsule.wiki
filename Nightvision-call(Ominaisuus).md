@@ -52,4 +52,7 @@ Omistaja on eri puollella maailmaa tai hänen lemmikinsä ovat eläimiä jotka o
 * Pitää testata ideaali oloissa
 * Pitää testata huonossa oloissa
 
+### Testitapaukset
+* [Testitapaus] (https://github.com/Randray/Pet_capsule/wiki/Testitapaus-1-JH)
+
 
