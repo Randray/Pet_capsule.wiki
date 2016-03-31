@@ -8,7 +8,7 @@
 
 ### Testin kuvaus
 
-Tarkistettaan toimiiko Nightvison call
+Tarkistettaan toimiiko Nightvison call eri valotilainteissa
 
 ### Testin tavoite
 
@@ -29,9 +29,11 @@ Testin tavoitteena on testata kuinka hyvin Nightvison call toimii erillaisissa v
 ### Testiaskeleet:
 
 Toista seuraavat testiaskeleet pimeässä, hämärässä, valoisalla ja huoneen valossa.
- 1. Paina Nightvision call nappia.
- 2. Tarkista kuvan laatuu ja näkyvyys
- 3. Lopeta Nightvision call. 
+| Testiaskel | Odotettu tulos |
+| :-----: | :-----: |
+| Painetaan Nightvision-call nappia | Nightvision call alkaa |
+| Katsotaan kuvan laatu | Kuvasta pitää saada selvää |
+| Katsotaan näkyykö puhelussa mitään | Puhelusta pitää näkyä | 
 
 ### Huomioitava testin aikana
 * Huom: Videopuhelu ei saa katketa toiminon aikana.
@@ -43,5 +45,5 @@ Toista seuraavat testiaskeleet pimeässä, hämärässä, valoisalla ja huoneen 
 
 ### Testin "tuomio"/tulos:
 
-PASS Jos jokainen puhelu onnistuu.
-FAIL Jos joku puhelu epäonnistuu.
+* PASS Jos jokainen puhelu onnistuu.
+* FAIL Jos joku puhelu epäonnistuu.
