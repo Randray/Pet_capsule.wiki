@@ -139,16 +139,19 @@ Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule
 |YVA0004| Puhelin sovelluksen on toimittava Apple tuotteissa|
 |YVA0005| Videopuhelun laatuu ei saa olla huono |
 |YVA0006| Eläin pitää pystyä ruokkimaan etänä |
+|YVA0007| Eläimet on nähtävä pimeässä|
+|YVA0008| Eläimen pitää saada näkökontakti etänä|
+|YVA0009| Eläimestä on saatava otta kuvia| 
 
 
 ## Tunnistetut toiminnnalliset vaatimukset 
 
 | Vaatimus ID | Kuvaus | 
 |:-----:|:-----:|
-|VAT0001| Toiminnnallinen |
+|VAT0001| Käyttäjä voi luoda tunnukset |
 |VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | 
 |VAT0003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | 
-|VAT0004| Käyttäjä voi kirjautua FAcebookin tunnuksilla|
+|VAT0004| Käyttäjä voi kirjautua Facebookin tunnuksilla|
 |VAT0005| Käyttäjä voi kirjautua Google+:n tunnuksilla|
 |VAT0006| Käyttäjä voi kirjautua Twitterin tunnuksilla|
 
@@ -162,12 +165,12 @@ Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule
 | Vaatimus ID | Kuvaus |
 |:-----:|:-----:|
 |VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle |
-|VAL0202| Palvelun saatavuus on oltava 99.1 % | 
+|VAL0202| Palvelun saatavuus on oltava 91 % | 
 |VAL0203| Käyttäjän tiedot on salattavat | 
-|VAL0204| Eläimet on nähtävä piemessä|
-|VAL0205| Eläimen pitää saada näkökontakti etänä|
-|VAL0206| Eläimestä on saata otta kuvia| 
-|VAL0207| Yhdellä asiakkaalla saa olla vain yksi videopuhelu auki|
+|VAL0204| Yhdellä asiakkaalla saa olla vain yksi videopuhelu auki|
+|VAL0205| Palvelu on oltava saatavilla palvelimen kuormituksen ollessa alle 80% |
+|VAL0206| Nettisivun tulee toimia kaikkilla selaimilla|
+
 
 
 
