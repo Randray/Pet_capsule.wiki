@@ -1,6 +1,9 @@
 ## Pet capsule-palvelun vaatimusmäärittely
+Dokumentin versionumero 0.3
 
-Dokumentin versionumero 0.2
+## Sisältö
+
+
 
 ### Materiaalin luokittelu
 
@@ -12,29 +15,7 @@ Pet capsule OY
 
 
 
-## Sisältö
-1. Materiaalin luokittelu
-2. Oikeudet
-3. Sisältö
-4. Johdatus
-5. Lyhyt tuotekuvaus
-6. Tilaaja
-7. Toimittaja
-8. Aikataulu
-9. Sidosryhmät
-10. Asiakasprofiilit
-11. Sidosryhmäkartta
-12. Yleinen palvelun asiakaspolku
-13. Asiakaspolku Videopuhelu 
-14. Käyttötapaus 
-15. Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
-16. Tärkeimmät ominaisuudet 
-17. Riskit 
-18. Yleiset vaatimukset 
-19. Tunnistetut toiminnnalliset vaatimukset 
-20. Tunnistetut laadulliset /ei-toiminnalliset vaatimukset 
-21. Riskiperustainen esi-testaussuunnitelma
-22. Lähteet
+
 
 
 ## Johdatus
@@ -170,104 +151,45 @@ Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule
 
 ## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset 
 
-  * [Esimerkkejä tietoturvavaatimuksista](https://confluence.csc.fi/display/oppija/10.+Tietoturvavaatimukset)
-
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | "ASAP"-tuotantotiimi | P1 |
-|VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  "ASAP"-tuotantotiimi | P5 |
-|VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
-
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
-
-### Käytettävyys
 
 
-
-# Käyttöliittymä prototyyppi
-
-
-### Prototyypin esittely
-
-   * Linkit prototyyppi ympäristöön
-   * Tarvittavat tiedot prototyypin tarkasteluun
-
-
-## Palvelun/ohjelmiston arkkitehtuuri
-
-  * Tämä osio voidaan sisällyttää osaksi teknistä suunnittelua. 
-  * Vaatimusmäärittelyssä voi kuitenkin olla  hyvä tarvittaessa kuvata yleistä totetutusta ja siihen liittyviä ongelmakohtia
-  
-
-![](https://camo.githubusercontent.com/5c169deb4debb278bb6219208f577843075ddab3/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6179707170797376726831316133312f636f6e747269626f6172642d6172636869746563747572652e706e673f646c3d31)
-
-   * [Esimerkki elävästä elämästä](https://confluence.csc.fi/display/OPHPALV/Koodistopalvelun+tekninen+dokumentaatio)
+| Vaatimus ID | Kuvaus |
+|:-----:|:-----:|
+|VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle |
+|VAL0202| Palvelun saatavuus on oltava 99.1 % | 
+|VAL0203| Käyttäjän tiedot on salattavat | 
+|VAL0204| Eläimet on nähtävä piemessä|
+|VAL0205| Eläimen pitää saada näkökontakti etänä|
+|VAL0206| Eläimestä on saata otta kuvia| 
+|VAL0207| Jotain|
 
 
 
 
-### Luokkaehdokkaat 
-
-  * Yleensä osa tarkempaa suunnittelua
-  * Voidaan viitata linkeillä...
-
-  * Tunnistetut luokkaehdokkaat
-
-![](https://www.lucidchart.com/publicSegments/view/16b2b5a7-f349-48bf-8efb-594521131e09/image.png)
-
-### Luokkamalli 
-
-  * Ainoastaan karkea kuvaus tarpeen ?
-
-![](https://www.lucidchart.com/publicSegments/view/c680dd6c-6e68-43b7-bf6c-421bbe21a17c/image.png)
-
-### Toiminta kuvaus 
-
-  * Sekvenssikuvalla on aika kätevä esittää muutakin
-
-![](https://en.wikipedia.org/wiki/File:CheckEmail.svg)
-
-### Sijoittelunäkymä 
-
-  * Vaatimusmäärittelyssä tämä saattaa olla yksi hyödyllisimpiä UML-kuvauksia ?
-  * Miten ohjelmisto/palvelu tulee karkeasti toimimaan osana vanhaa totetutusta..
-  * Miten olemassa oleva järjestelmä tulee karkeasti toimimaan
-
-![](https://www.lucidchart.com/publicSegments/view/6f727a36-f880-4dca-b5ac-133f6f860697/image.png)
 
 
-## Riskiperustainen esi-testaussuunnitelma
-
-### Tunnistetut riskit ja testikohtee
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
 
 
-##  Julkaisusuunnitelma ja priorisointi
-
-Julkaisujärjestys ei aina ole lineaarinen. [Ks. Kriittinen polku](https://fi.wikipedia.org/wiki/Kriittinen_polku)
-Joskus se saattaa tuntua siltä: [Release Plan](https://wiki.documentfoundation.org/ReleasePlan)
 
 
-Toiminnallisuudet ja toteuttamisjärjestys
-
-  * Ominaisuus 1 - Maaliskuu 2019
-  * Ominaisuus 3 - Huhtikuu 2019
-  * Ominaisuus 5 - Toukokuu 2019
-  * Ominaisuus 2 - Syyskuu 2019
-  *     
 
 
-### Priorisointi 
 
 
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
 
-## Standardit ja lähteet
 
 
-# Lähteitä
 
-  * https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
+
+
+
+
+
+
+
+
+
+
+
+
