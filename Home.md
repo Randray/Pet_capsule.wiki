@@ -166,7 +166,7 @@ Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule
 |VAL0204| Eläimet on nähtävä piemessä|
 |VAL0205| Eläimen pitää saada näkökontakti etänä|
 |VAL0206| Eläimestä on saata otta kuvia| 
-|VAL0207| Jotain|
+|VAL0207| Yhdellä asiakkaalla saa olla vain yksi videopuhelu auki|
 
 
 
