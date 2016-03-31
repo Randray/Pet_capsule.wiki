@@ -103,9 +103,9 @@ Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule
 
 ### [Videopuhelu](https://github.com/Randray/Pet_capsule/wiki/Videopuhelu)
 
-### [Lämmönsäätö](https://github.com/Randray/Pet_capsule/wiki/L%C3%A4mp%C3%B6tilans%C3%A4%C3%A4t%C3%B6-%28Ominaisuus%29)
+### Lämmönsäätö
 
-### [Ruoanjakaja](https://github.com/Randray/Pet_capsule/wiki/Ruoanjakaja-%28Ominaisuus%29)
+### [Ruoanjakaja](https://github.com/Randray/Pet_capsule/wiki/JK-Ruoanjakaja-%28Ominaisuus%29)
 
 ### Etäruokinta
 
@@ -130,21 +130,26 @@ Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule
 
 ## Yleiset vaatimukset 
 
-  * Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
 
 | Vaatimus ID | Kuvaus |
 |:-----:|:-----:|
-|YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen |
-|YVA0002| Palvelun täytyy toimia Windows Phonessa | 
+|YVA0001| Puhelin sovelluksen täytyy toimia Android |
+|YVA0002| Puhelin sovelluksen täytyy toimia Windows Phonessa | 
 |YVA0003| Palvelun täytyy toimia Windows 95:ssa, koska johtajalla on moinen koneessaan! | 
+|YVA0004| Puhelin sovelluksen on toimittava Apple tuotteissa|
+|YVA0005| Videopuhelun laatuu ei saa olla huono |
 
-## Tunnistetut toiminnnalliset vaatimukset (
+
+## Tunnistetut toiminnnalliset vaatimukset 
 
 | Vaatimus ID | Kuvaus | 
 |:-----:|:-----:|
 |VAT0001| Toiminnnallinen |
 |VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | 
 |VAT0003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | 
+|VAT0004| Käyttäjä voi kirjautua FAcebookin tunnuksilla|
+|VAT0005| Käyttäjä voi kirjautua Google+:n tunnuksilla|
+|VAT0006| Käyttäjä voi kirjautua Twitterin tunnuksilla|
 
 
 
