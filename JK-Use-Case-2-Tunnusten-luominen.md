@@ -32,6 +32,6 @@
 
 Käyttäjän PetCapsule-tunnukset on luotu ja niillä voi kirjautua sisään.
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Käyttötiheys
 
 Tunnukset luodaan käyttäjälle kerran.
