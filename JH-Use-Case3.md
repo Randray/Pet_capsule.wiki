@@ -41,6 +41,6 @@
 Hyvä jos ei halua tuijottaa tyhjää capsulea
 
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Käyttötiheys
 Joka kerta kun videopuhelu on auki tai melkein
 
