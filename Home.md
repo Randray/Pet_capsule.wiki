@@ -85,7 +85,7 @@ Tämä on harjoitus. Teemme sivua josssa on tuotte kehittelyä Pet-Capsule
 
 ## Sidosryhmäkartta 
 
-![](https://www.lucidchart.com/publicSegments/view/2953ca3a-fa9e-4cf4-a021-f2f0bf6d331c/image.jpeg)
+![](https://www.lucidchart.com/publicSegments/view/1930c608-b8e3-42be-bd95-fb615c90edcf/image.jpeg)
 
 
 
